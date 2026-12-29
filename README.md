@@ -198,7 +198,7 @@ Licenciado bajo **GNU GPL v3.0**
 * Uso comercial permitido
 * Trabajos derivados también deben ser **open source** bajo GPL v3
 
-Texto completo: [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html)
+Texto completo: [LICENSE](LICENSE)
 
 ---
 
