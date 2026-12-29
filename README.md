@@ -1,14 +1,14 @@
-# FastNeural
-
-<p>
-  <img src="assets/horizontal.png" alt="FastNeural" width="500"/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AndyCG03/andy_clemente_portfolio/main/public/projects/card-fastneural.webp" alt="FastNeural" width="100%">
 </p>
+
+<h1 align="center">FastNeural</h1>
+
+<p align="center">API de IA local: texto, audio, embeddings y OCR en equipos modestos</p>
 
 API de servicios de IA con **FastAPI** optimizada para dispositivos de bajos recursos. Incluye generación de texto, transcripción de audio, embeddings, OCR y capacidades de **Business AI** (clasificación, sentimiento, NER, resumen y traducción).
 
----
-
-## 🚀 Inicio Rápido (Baremetal - Linux)
+## Inicio Rápido (Baremetal - Linux)
 
 ```bash
 # 1. Crear entorno virtual
@@ -37,9 +37,7 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 **Autenticación:**
 Agregar header `X-API-Key: tu_api_key_aqui`.
 
----
-
-## 📡 Endpoints Principales
+## Endpoints Principales
 
 ### Generación de Texto
 
@@ -84,9 +82,7 @@ curl -X POST "http://localhost:8000/ocr/recognize" \
   -F "image=@documento.jpg"
 ```
 
----
-
-## 🏢 Business AI Endpoints
+## Business AI Endpoints
 
 Todos requieren `X-API-Key`.
 
@@ -102,9 +98,7 @@ Todos requieren `X-API-Key`.
 
 > Cada endpoint incluye ejemplos y parámetros en Swagger UI.
 
----
-
-## 📦 Modelos Compatibles
+## Modelos Compatibles
 
 | Tipo                                   | Modelo                                             | Ubicación / Descarga                      |
 | -------------------------------------- | -------------------------------------------------- | ----------------------------------------- |
@@ -116,9 +110,7 @@ Todos requieren `X-API-Key`.
 
 > Modelos GGUF deben colocarse manualmente; el resto se descarga al primer uso.
 
----
-
-## 🔧 Configuración
+## Configuración
 
 Editar `.env` para personalizar:
 
@@ -127,9 +119,7 @@ Editar `.env` para personalizar:
 * **Seguridad:** rate limiting, CORS
 * **Rutas:** directorios de datos y logs
 
----
-
-## 🔐 Administración de API Keys
+## Administración de API Keys
 
 Endpoint: `/admin/keys/`
 Permite:
@@ -140,9 +130,7 @@ Permite:
 
 > Guarda las API keys al crearlas; no se pueden recuperar después.
 
----
-
-## 🐳 Docker
+## Docker
 
 ### Levantar con Docker Compose
 
@@ -200,17 +188,21 @@ FROM python:3.11-slim
 
 > Los modelos se montan como volumen (`./data/models:/app/data/models`) para persistir entre rebuilds.
 
----
-
-## 📄 Licencia
+## Licencia
 
 Copyright © 2026 **Andy Clemente Gago**
 
 Licenciado bajo **GNU GPL v3.0**
 
-* ✅ Uso, modificación y distribución permitida
-* ✅ Uso comercial permitido
-* ⚠️ Trabajos derivados también deben ser **open source** bajo GPL v3
+* Uso, modificación y distribución permitida
+* Uso comercial permitido
+* Trabajos derivados también deben ser **open source** bajo GPL v3
 
-Archivo completo: [LICENSE](LICENSE)
+Texto completo: [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html)
 
+---
+
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a> y <a href="https://github.com/DaryllLorenzo"><b>Daryll Lorenzo</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
